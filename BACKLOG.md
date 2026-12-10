@@ -41,4 +41,4 @@ Updated 2026-12-10. BC decides the order.
 
 - 2026-12-09: the brief is approved with the name Boost Yard, 1v1, full 3D with a chase camera, the art style block and 3 minute matches with 2 and 5 as options.
 - 2026-12-10: release 0.1.0 to the game page and The Game Shelf.
-- Waiting: an E5.5 override for 6 catch-up steps a frame.
+- 2026-12-10: E5.5 override approved: up to 6 catch-up steps a frame.
