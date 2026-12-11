@@ -1,22 +1,19 @@
 # Boost Yard: backlog
 
-Updated 2026-12-10. BC decides the order.
+Updated 2026-12-11. BC decides the order.
 
 ## Done
 
 - 0.1.0 The Yard (2026-12-10): one arena, the rocket car (drive, boost, slide, jump, double jump, dodge), the ball, goals, kickoffs, boost pads, a 3 minute clock, Ball cam, keyboard, controller and touch, ten achievements, stats and the start screen.
+- 0.3.0 The rival (2026-12-11): Teal, the computer's car, at Easy, Normal and Hard. Overtime on a tie, Win or Loss at full time, four more achievements, win and loss stats.
 
 ## Now
 
 - 0.2.0 Feel fixes: soften the roof beam shadows, clean up the exit warnings in the headless checks, and a first look at speed on a real phone.
 
-## Asked for by BC, not built yet
-
-- The computer rival at Easy, Normal and Hard (brief, release 0.3.0).
-
 ## Ideas to choose from (BC picks by number)
 
-1. The rival: one computer car that reads the ball, saves, clears and shoots, at three levels.
+1. Done in 0.3.0: the rival.
 2. Goal replay: a short slow look at every goal from a side camera.
 3. Wall driving: drive up the curved walls and along them.
 4. Air roll and air boost control for aerial hits.
@@ -26,6 +23,12 @@ Updated 2026-12-10. BC decides the order.
 8. Match twists: big ball, low gravity, small goals.
 9. Car parts to unlock by playing: bodies, paint, wheels and boost trails.
 10. Demolitions: hit a car at top speed to knock it out for 3 seconds.
+
+## Waiting on BC
+
+- Should Restart match while behind count as a loss or end the win streak?
+- A tamper check for backup codes in the shared kit (G5.19). It affects every kit game.
+- Is Hard too strong? Is Easy too soft?
 
 ## Later
 
@@ -42,3 +45,4 @@ Updated 2026-12-10. BC decides the order.
 - 2026-12-09: the brief is approved with the name Boost Yard, 1v1, full 3D with a chase camera, the art style block and 3 minute matches with 2 and 5 as options.
 - 2026-12-10: release 0.1.0 to the game page and The Game Shelf.
 - 2026-12-10: E5.5 override approved: up to 6 catch-up steps a frame.
+- 2026-12-10: start 0.3.0, the computer rival, ahead of the 0.2.0 feel fixes.
