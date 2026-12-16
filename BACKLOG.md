@@ -1,11 +1,12 @@
 # Boost Yard: backlog
 
-Updated 2026-12-11. BC decides the order.
+Updated 2026-12-15. BC decides the order.
 
 ## Done
 
 - 0.1.0 The Yard (2026-12-10): one arena, the rocket car (drive, boost, slide, jump, double jump, dodge), the ball, goals, kickoffs, boost pads, a 3 minute clock, Ball cam, keyboard, controller and touch, ten achievements, stats and the start screen.
 - 0.3.0 The rival (2026-12-11): Teal, the computer's car, at Easy, Normal and Hard. Overtime on a tie, Win or Loss at full time, four more achievements, win and loss stats.
+- 0.3.1 The new icon (2026-12-15): Sunset launch, BC's pick, on the phone, the game page and the browser tab.
 
 ## Now
 
@@ -46,3 +47,4 @@ Updated 2026-12-11. BC decides the order.
 - 2026-12-10: release 0.1.0 to the game page and The Game Shelf.
 - 2026-12-10: E5.5 override approved: up to 6 catch-up steps a frame.
 - 2026-12-10: start 0.3.0, the computer rival, ahead of the 0.2.0 feel fixes.
+- 2026-12-15: the APK icon is Sunset launch (option B on https://bclark10121-cloud.github.io/bc-decisions/2026-12-15-boost-yard-icon/): the giant ball soars over a sunset sun as the orange car leaps below.
