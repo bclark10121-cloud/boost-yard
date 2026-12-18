@@ -1,16 +1,18 @@
 # Boost Yard: backlog
 
-Updated 2026-12-15. BC decides the order.
+Updated 2026-12-18. BC decides the order.
 
 ## Done
 
 - 0.1.0 The Yard (2026-12-10): one arena, the rocket car (drive, boost, slide, jump, double jump, dodge), the ball, goals, kickoffs, boost pads, a 3 minute clock, Ball cam, keyboard, controller and touch, ten achievements, stats and the start screen.
 - 0.3.0 The rival (2026-12-11): Teal, the computer's car, at Easy, Normal and Hard. Overtime on a tie, Win or Loss at full time, four more achievements, win and loss stats.
 - 0.3.1 The new icon (2026-12-15): Sunset launch, BC's pick, on the phone, the game page and the browser tab.
+- 0.4.0 Feel fixes and landscape only (2026-12-18): the roof beams no longer stripe the pitch, the headless checks exit clean, a speed readout in Tester tools for the phone test, landscape only with the kit turn card (`STANDARDS_OVERRIDES.md` row 3), kit 1.33.0.
 
 ## Now
 
-- 0.2.0 Feel fixes: soften the roof beam shadows, clean up the exit warnings in the headless checks, and a first look at speed on a real phone.
+- Speed on a real phone: BC plays the 0.4.0 APK and reads the frame rate in Tester tools. A slow phone gets its own release.
+- Look: the top rim of the walls still throws one thin dark line across the pitch near each end at sunset (seen in the 0.4.0 look check). The same fix as the beams would remove it, if BC wants it gone.
 
 ## Ideas to choose from (BC picks by number)
 
@@ -48,3 +50,5 @@ Updated 2026-12-15. BC decides the order.
 - 2026-12-10: E5.5 override approved: up to 6 catch-up steps a frame.
 - 2026-12-10: start 0.3.0, the computer rival, ahead of the 0.2.0 feel fixes.
 - 2026-12-15: the APK icon is Sunset launch (option B on https://bclark10121-cloud.github.io/bc-decisions/2026-12-15-boost-yard-icon/): the giant ball soars over a sunset sun as the orange car leaps below.
+- 2026-12-17: landscape only (orientation review of every Shelf game, "Yes, as listed").
+- 2026-12-18: 0.4.0 is Feel fixes, riding with landscape only.
