@@ -1,6 +1,6 @@
 # Boost Yard: backlog
 
-Updated 2026-12-18. BC decides the order.
+Updated 2026-12-30. BC decides the order.
 
 ## Done
 
@@ -8,16 +8,20 @@ Updated 2026-12-18. BC decides the order.
 - 0.3.0 The rival (2026-12-11): Teal, the computer's car, at Easy, Normal and Hard. Overtime on a tie, Win or Loss at full time, four more achievements, win and loss stats.
 - 0.3.1 The new icon (2026-12-15): Sunset launch, BC's pick, on the phone, the game page and the browser tab.
 - 0.4.0 Feel fixes and landscape only (2026-12-18): the roof beams no longer stripe the pitch, the headless checks exit clean, a speed readout in Tester tools for the phone test, landscape only with the kit turn card (`STANDARDS_OVERRIDES.md` row 3), kit 1.33.0.
+- 0.5.0 New cars and yard (2026-12-30): new toy car bodies for you and Teal, a scrapyard of floodlights, cranes, crushers, stands, car towers and tires around the walls, notes that wait for the big banner, browser saves of the game's own, kit 1.35.1.
 
 ## Now
 
-- Speed on a real phone: BC plays the 0.4.0 APK and reads the frame rate in Tester tools. A slow phone gets its own release.
+- 0.6.0 Goal replay (idea 2, BC's pick of 2026-12-18): after each goal a slow look at the last few seconds from a side camera. Skip with one press. A Goal replays switch in Settings. The brief is written and a first part is built. Waits for BC's go.
+- Four more car bodies are made and not in the game yet: scrapper truck, bubble car, muscle car and van. They fit ideas 6 and 9. The muscle car still needs rocket nozzles.
+- The start screen still shows the old painted scene. It could show the new cars.
+- Speed on a real phone: 0.5.0 holds 60 frames a second on a Retroid Pocket Flip2. A phone is still to be measured. A slow phone gets its own release.
 - Look: the top rim of the walls still throws one thin dark line across the pitch near each end at sunset (seen in the 0.4.0 look check). The same fix as the beams would remove it, if BC wants it gone.
 
 ## Ideas to choose from (BC picks by number)
 
 1. Done in 0.3.0: the rival.
-2. Goal replay: a short slow look at every goal from a side camera.
+2. In 0.6.0: goal replay.
 3. Wall driving: drive up the curved walls and along them.
 4. Air roll and air boost control for aerial hits.
 5. 2v2: you and a teammate bot against two computer cars.
@@ -52,3 +56,5 @@ Updated 2026-12-18. BC decides the order.
 - 2026-12-15: the APK icon is Sunset launch (option B on https://bclark10121-cloud.github.io/bc-decisions/2026-12-15-boost-yard-icon/): the giant ball soars over a sunset sun as the orange car leaps below.
 - 2026-12-17: landscape only (orientation review of every Shelf game, "Yes, as listed").
 - 2026-12-18: 0.4.0 is Feel fixes, riding with landscape only.
+- 2026-12-18: goal replay is next, then paused.
+- 2026-12-30: reopened ("boost yard, then scenic route"). 0.5.0 is the new art, and goal replay moves to 0.6.0. BC: "Yes, release it".
